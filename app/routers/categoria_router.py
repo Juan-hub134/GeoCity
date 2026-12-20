@@ -5,5 +5,5 @@ from app.services.categoria_service import cadastrar_categoria
 router = APIRouter()
 
 @router.post("/categorias", status_code=201)
-def cadastrar_categoria(categoria: CategoriaSchema):
+def cadastrar(categoria: CategoriaSchema):
     return cadastrar_categoria(categoria)
