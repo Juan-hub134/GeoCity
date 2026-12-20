@@ -1,4 +1,4 @@
-from app.conexao import Base
+from app.core.conexao import Base
 from sqlalchemy import Column, ForeignKey, BigInteger, String,Boolean, DateTime
 from geoAlchemy2 import Geometry
 

@@ -1,4 +1,4 @@
-from app.database.conexao import Base
+from app.core.conexao import Base
 from sqlalchemy import Column, BigInteger, String
 class Categoria(Base):
     __tablename__ = "categoria"
