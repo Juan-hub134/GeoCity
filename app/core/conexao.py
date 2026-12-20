@@ -18,5 +18,5 @@ engine = create_engine(
     DATABASE_URL,
     echo=True
 )
-Base = declarative_base()
+Base = declarative_base() #herda nas classes de models para mapear as tabelas do banco de dados, parecido com jpa, mas longe de ser igual
 SessionLocal = sessionmaker(engine)

@@ -8,7 +8,7 @@ class Estabelecimento(Base):
     nome = Column(String(255))
     descricao = Column(String(255))
     endereco  = Column(String(255))
-    categoria_id = Column(Integer, ForeignKey("categoria.id"))
+    categoria_id = Column(BigInteger, ForeignKey("categoria.id"))
     ativo = Column(Boolean, default=True)
     data_cadastro = Column(DateTime, default=datetime.utcnow)
     localizacao = Column(Geography(geometry_type='POINT', srid=4326))
