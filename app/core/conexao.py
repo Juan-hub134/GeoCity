@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv #carrega variáveis de ambiente
 from sqlalchemy import create_engine, URL
-from sqlalchemy.orm import sessionmaker, DeclarativeBase
+from sqlalchemy.orm import sessionmaker, declarative_base
 
 load_dotenv() # vai procurar um arquivo .env na raiz do projeto e carregar as variáveis de ambiente
 
@@ -18,4 +18,5 @@ engine = create_engine(
     DATABASE_URL,
     echo=True
 )
-Base = DeclarativeBase()
+Base = declarative_base()
+SessionLocal = sessionmaker(engine)
